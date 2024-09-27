@@ -1,4 +1,4 @@
-Welcome to the starground-modding wiki!
+### Welcome to the starground-modding wiki!
 
 This is a public Github repository where modders can get mod templates, open issues to improve modding support, and read through the wiki for instructions on how to mod things.
 
