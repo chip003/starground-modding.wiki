@@ -4,6 +4,6 @@ This is a public Github repository where modders can get mod templates, open iss
 
 If you have any questions, feel free to ask away on Discord in the modding category, or send Big Boy (Jesse) a DM with your question.
 
-## Helpful Pages
+## Where to Start
 * [How to Start Modding](https://github.com/chip003/starground-modding/wiki/Getting-Started-With-Modding)
 * [How to Install Mods](https://github.com/chip003/starground-modding/wiki/Installing-Mods)
