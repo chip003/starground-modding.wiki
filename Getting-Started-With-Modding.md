@@ -4,14 +4,16 @@ This wiki will go over the requirements and basics of setting up your Godot proj
 
 ## Requirements
 Mod projects require a few things:
-* Mods need to be made inside of Godot 4.3
-* Mods need to export GDScript as text (more on that in exporting)
-* Mods require an info.json file. An example can be found inside of templates.
+1. Mods need to be made inside of Godot 4.3
+2. Mods need to export GDScript as text (more on that in exporting)
+3. Mods require an info.json file. An example can be found inside of templates.
+4. Dangerous classes are disallowed (OS, FileAccess, DirAccess, IP, and ResourceLoader). Mods are scanned on load, and will fail to load if containing these.
 
 ## Modding
 Modding is pretty flexible, since it's done through Godot. This allows you to do all sorts of things, like:
 * Adding new buildings, items, effects, and more
-* Modifying base-game assets (images, sounds, etc.)
+* Modifying base-game assets (images, sounds, scripts, etc.)
+* Texture packs that just replace images or sounds
 * And pretty much anything else you can think of!
 
 Modding is done the same way as regular game development in Godot. You can add scenes, code, and images into your project in the usual way.
@@ -22,7 +24,7 @@ To integrate your content into the game, it's recommended to do this through the
 ### Replacing Assets
 Mods can include a file named "mod_initial_load.gd" in the res:// directory. This script will be ran once when your mod is initiated. This is the perfect place to use functions like add_building_entry() in order to integrate your modded content in. Examples of how to do this, and other related modding functions can be seen in the project in templates.
 
-In order to replace base-game assets, you only need to name them the same thing. For example, to replace the collector, you can create the Sprites folder and name your new sprite collector.png. This works the same way with sounds and any other assets.
+In order to replace base-game assets, you only need to name them the same thing in the same location. For example, to replace the collector, you can create the Sprites folder and name your new sprite collector.png. This works the same way with sounds and any other assets.
 
 ## Exporting
 When you've built your mod, exporting is pretty straight forward, but there are a few things to be aware of.
@@ -33,4 +35,4 @@ Once your export settings are configured properly, export it as a ZIP (not a pck
 
 ## Tips
 1. You should avoid replacing base-game scenes and code as little as possible. Every time you modify something in vanilla Starground, you run the risk of conflicting with other mods. You should always use the ModAPI script for adding your modded content into the game in the proper way.
-2. 
+2. Mods can be client side or server side. As long as you don't need any networking, you can make mods that work on vanilla servers.
