@@ -4,7 +4,10 @@ Starground contains many types of tags for items and buildings, and these can ch
 
 ## Items
 ### Required Tags
-
+* Name (String)
+> The name that is displayed for an item
+* Sprite (Object)
+> A sprite that is loaded in with load(file_path)
 ***
 ### General Tags
 * StackSize (int)
