@@ -25,7 +25,7 @@ Starground contains many types of tags for items and buildings, and these can ch
 > Makes an item display that it's farmable when hovered over.
 ***
 
-Weapon Tags
+### Weapon Tags
 * Damage (float)
 > How much damage an item does when placed in a weapon.
 * Cooldown (float)
