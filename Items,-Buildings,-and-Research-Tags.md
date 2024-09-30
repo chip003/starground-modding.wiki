@@ -68,7 +68,7 @@ Starground contains many types of tags for items and buildings, and these can ch
 * CanPlaceWater (bool)
 > Whether or not a building can be placed on water.
 * PowerStatus (float)
-> How much power a building uses.
+> How much power a building uses. Positive for power generation, and negative for power consumption.
 * PlayerCollision (bool)
 > Whether or not a building can be placed onto players.
 * SpriteArray (Array)
