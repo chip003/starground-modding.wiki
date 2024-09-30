@@ -1,3 +1,24 @@
+# Data Tables
+Starground has multiple data tables that modders can access. Functions to add resources to these can be found in the ModAPI class. Anything that CAN be placed into one of these tables, NEEDS to.
+
+These all contain IDs with data entries that the game uses to read data. These tables include:
+* Items Table
+> Contains entries for items.
+* Buildings Table
+> Contains entries for buildings
+* Effects Table
+> Contains entries for effects (statuses applied to entities).
+* Loot Table
+> Contains arrays for loot tables that are used in various locations in-game.
+* Recipe Table
+> Contains all recipes for buildings.
+* Spawner Table
+> Contains filepaths for buildings to be spawned for clients (for multiplayer)
+* Caching Table
+> Loads filepaths on game loading to improve performance
+
+Below in tags is a description of tags for each of these tables, and what they do.
+
 # Tags
 
 Starground contains many types of tags for items and buildings, and these can change how they behave in-game. All tags are entries in a dictionary, with each tag being formatted as "TagName": entry.
