@@ -99,3 +99,26 @@ Starground contains many types of tags for items and buildings, and these can ch
 * CanRotate (bool)
 > Whether or not a building can be rotated with R.
 ## Research
+### Required Tags
+* Name (String)
+> Name that is displayed for the research.
+* Input (Array)
+> An array of items that are required for a research (e.x. "Input": {"ID": "starground:gear", "Amount": 20}]
+* Unlocks (Array)
+> An array of IDs for what things are unlocked when a research is completed. Can contain items (for recipes) or buildings (e.x. "Unlocks": ["starground:building_conveyor_v2", "starground:steel"])
+***
+### Optional Tags
+* Requires (Array)
+> A list of research IDs that are required for a research until it can be selected.
+* Type (Enum)
+> Denotes what kind of research. Uses Global.RESEARCH_TYPES. Can use RESEARCH_TYPES.SINGLE (one-time research), RESEARCH_TYPES.INFINITE (infinite research), or RESEARCH_TYPES.TIERED (a combo between single and infinite that requires different materials at each level).
+### Infinite Research Tags
+* CostMultiplier (float)
+> A cost multiplier that will be applied to the input items for each level (a.k.a level 5 will cost Amount*(multiplier^5) )
+* EffectIncrement (float)
+> A value that will increment for each level (a.k.a level 5 will have an increment of 1)
+### Tiered Research Tags
+* EffectIncrement (float)
+> Same as EffectIncrement for Infinite Research
+* Input (Array)
+> Input works mainly the same way, except instead of items, now the array holds arrays of input items for each level of research. So level 1 will access the first array, level 2 will access the second etc.
