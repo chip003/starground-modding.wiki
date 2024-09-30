@@ -3,7 +3,14 @@
 Components are an easy way to add specific functionality to your scenes without the hassle of inheriting tons of functions and variables from parent classes. These are all in the form of a scene that you can add as a child to your scenes.
 
 ## save_component.tscn
-This component is a very simple and easy way of saving your modded buildings to a game's save. This component will automatically save the location, name, and a few other properties, any data inside of an Inventory Component, and can save custom variables as well. To save a custom variable, add it to the Variables array in the inspector panel. This should be a string of the name of your variable.
+This component is a very simple and easy way of saving your modded buildings to a game's save. This component will save a building's:
+* Filepath
+* Name
+* Position
+* Inventory (from inventory components)
+* Custom variables
+
+To save a custom variable, add it to the Variables array in the inspector panel. This should be a string of the name of your variable.
 
 If you don't need any special variables saved however, then it's as simple as throwing it into your scene, and your done!
 
