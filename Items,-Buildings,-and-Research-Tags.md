@@ -44,5 +44,19 @@ Starground contains many types of tags for items and buildings, and these can ch
 ***
 
 ## Buildings
+### Required Tags
+* ObjectName (String)
+> The name that is displayed for a building.
+* ObjectPath (String)
+> A filepath pointing to the object's scene.
+* ObjectSize (Vector2)
+> A Vector2 specifying an object's size in tiles (e.x. a chest has a size of Vector2(1,1)).
+* Sprite (Object)
+> A sprite preview that is loaded in with load(file_path).
+* Description (String)
+> A description for a building.
+* Ingredients (Array)
+> An array filled with item dictionaries of what is required to build a building (e.x. "Ingredients": [{"ID": "starground:stone", "Amount": 10}]
+***
 
 ## Research
