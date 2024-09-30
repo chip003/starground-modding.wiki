@@ -58,5 +58,23 @@ Starground contains many types of tags for items and buildings, and these can ch
 * Ingredients (Array)
 > An array filled with item dictionaries of what is required to build a building (e.x. "Ingredients": [{"ID": "starground:stone", "Amount": 10}]
 ***
-
+### Optional Tags
+* UsesFuel (bool)
+> Whether or not a building uses fuel.
+* BuildingsCategory (String)
+> Which building category a building will be placed into in the buildings menu.
+* CanPlaceLand (bool)
+> Whether or not a building can be placed on land.
+* CanPlaceWater (bool)
+> Whether or not a building can be placed on water.
+* PowerStatus (float)
+> How much power a building uses.
+* PlayerCollision (bool)
+> Whether or not a building can be placed onto players.
+* SpriteArray (Array)
+> An array for rotating buildings like Movers. Requires 4 loaded image sprites for each rotation.
+* SpriteOffset (Vector2)
+> An offset to display the preview image when building a building.
+* CanRotate (bool)
+> Whether or not a building can be rotated with R.
 ## Research
