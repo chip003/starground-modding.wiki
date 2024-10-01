@@ -1,6 +1,6 @@
 # Components
 
-Components are an easy way to add specific functionality to your scenes without the hassle of inheriting tons of functions and variables from parent classes. These are all in the form of a scene that you can add as a child to your scenes.
+Components are an easy way to add specific functionality to your scenes without the hassle of inheriting tons of functions and variables from parent classes. These are all in the form of a scene that you can add as a child to your scenes (don't use the script!).
 
 ## save_component.tscn
 This component is a very simple and easy way of saving your modded buildings to a game's save. This component will save a building's:
