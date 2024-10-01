@@ -1,4 +1,4 @@
-This section of documentation goes over the art side of Starground, and what measures should be taken if modders want to emulate the vanilla art style.
+This section of documentation goes over the art side of Starground, and what measures should be taken if modders want to emulate the vanilla art style. There's nothing wrong with mods having their own unique aesthetic, but sometimes fitting in is a better experience for players.
 
 ## Drawing Program
 All art for Starground is done in [paint.net](https://www.getpaint.net/) (different from Microsoft Paint!). However, I don't recommend this unless you're on Windows, need a general multi-purpose program, and need something free.
