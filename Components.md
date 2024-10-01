@@ -8,7 +8,7 @@ This component is a very simple and easy way of saving your modded buildings to 
 * Name
 * Position
 * Inventory (from inventory components)
-* Custom variables
+* Custom variables (variable's in the main scene's script)
 
 To save a custom variable, add it to the Variables array in the inspector panel. This should be a string of the name of your variable.
 
