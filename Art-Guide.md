@@ -20,6 +20,8 @@ Typically I recommend using the base colors of the Endesga palette, but don't be
 * All lighting comes from directly above for most sprites, and then only top-right when needed.
 * Excessive detail should be avoided in order to maintain readability and simplicity (detail stems from multiple sprites next to each other anyways).
 
+When in doubt, look at what sprites are already in the game!
+
 ## Asset Sizes
 Starground is centered around the standard tile size, which is 16x16. All assets in the game are typically a multiple of this tile size, or use it as a frame of reference in some way. Some common sizes are:
 
