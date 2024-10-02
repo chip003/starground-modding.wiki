@@ -24,8 +24,8 @@ Modding is done the same way as regular game development in Godot. You can add s
 ## Integrating Modded Content
 To integrate your content into the game, it's recommended to do this through the ModAPI class. This is a helper class that integrates your content in a way that is safe alongside other mods. Anything you do through the ModAPI class should rarely ever have conflicts with other mods (as long as IDs and asset names are different).
 
-### Replacing Assets
-Mods can include a file named "mod_initial_load.gd" in the res:// directory. This script will be ran once when your mod is initiated. This is the perfect place to use functions like add_building_entry() in order to integrate your modded content in. Examples of how to do this, and other related modding functions can be seen in the project in templates.
+### Adding or Replacing Content
+Inside of info.json, you can point to an initial script to load within the res:// directory. This script will be ran once when your mod is initiated. This is the perfect place to use functions like add_building_entry() in order to integrate your modded content in. Examples of how to do this, and other related modding functions can be seen in the project in templates.
 
 In order to replace base-game assets, you only need to name them the same thing in the same location. For example, to replace the collector, you can create the Sprites folder and name your new sprite collector.png. This works the same way with sounds and any other assets.
 
