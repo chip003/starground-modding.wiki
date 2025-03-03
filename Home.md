@@ -6,6 +6,4 @@ If you have any questions, feel free to ask away on Discord in the modding categ
 
 Modders are encouraged to leave issues on this repository in order to improve modding support. This could be a feature suggestion for modding resources, or potential improvements to documentation.
 
-## Where to Start
-* [How to Start Modding](https://github.com/chip003/starground-modding/wiki/Getting-Started-With-Modding)
-* [How to Install Mods](https://github.com/chip003/starground-modding/wiki/Installing-Mods)
+To get started, head over to the [modding wiki](https://chip003.github.io/starground-modding/).
